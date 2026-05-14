@@ -12,17 +12,16 @@ const sentences = [
 ];
 
 function result(sentences) {
-    let maxWords = 0;
+let maxWords = 0;
 
-    for (const sentence of sentences){
-        const wordCount = sentence.trim().split(/\s+/).length;
+for (const sentence of sentences){
+    const wordCount = sentence.trim().split(/\s+/).length;
 
-        if (wordCount > maxWords) {
-            maxWords = wordCount;
-        }
+    if (wordCount > maxWords){
+        maxWords = wordCount;
     }
-    return maxWords;
-  }
-
+}
+return maxWords;
+}
 
 console.log(result(sentences));
